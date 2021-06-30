@@ -1,4 +1,4 @@
-# Hello World
+# 1. Hello World
 In this chapter you will introduce you to Tic in the most traditional way possible: a script that prints "Hello World!" to the screen. <br/>
 This chapter also shows you how to install the Tic compiler (linux) and how to use it. At the end of this chapter you will have your first Tic script compiled and executable!
 
@@ -20,5 +20,8 @@ Before actually compiling and executing anything, we need the Tic compiler. The 
 
 ### Getting used to Ticcomp
 Now we're all good to go! First, validate your installation by running `ticcomp --version`. The correct version should be displayed.
+![Screenshot](version.png)
+
+
 
 **W.I.P**
