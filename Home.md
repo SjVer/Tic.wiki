@@ -2,7 +2,7 @@
 This series of small tutorials teach you how to use Tic and unleash your creativity on this unique language. I assume that the ones that go through this course already have some basic programming knowledge, so I won't explain things like what exactly functions are or how to do arithmetic. What I will teach you is how Tic's pretty unique syntax works and what its compiler expects of your code. <br/><br/>
 This course contains the following chapters:
 
-1. [Hello World](https://github.com/SjVer/Tic/wiki/Variables) <br/>
+1. [Hello World](https://github.com/SjVer/Tic/wiki/Hello-World) <br/>
 In this chapter you will introduce you to Tic in the most traditional way possible: a script that prints "Hello World!" to the screen. <br/>
 This chapter also shows you how to install the Tic compiler (linux) and how to use it. At the end of this chapter you will have your first Tic script compiled and executable!
 
