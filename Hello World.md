@@ -20,7 +20,7 @@ Before actually compiling and executing anything, we need the Tic compiler. The 
 
 ### Getting used to Ticcomp
 Now we're all good to go! First, validate your installation by running `ticcomp --version`. The correct version should be displayed.
-![Screenshot](version.png)
+<br/>![Screenshot](version.png)<br/>
 
 
 
