@@ -25,5 +25,10 @@ The ticcomp command comes with a few positional and optional arguments. Run `tic
 That might be quite a lot at once, so let's break down the options and arguments that'll matter in this series.
 1. **input** <br/>
 This is the only positional argument, meaning that it must be given. You probably already guessed what you'll need to give here: the Tic script you want to compile.
+2. **-o / --output** <br/>
+This is the optional argument you'll probably be using the most. When used, an output file must be supplied. Using this option simply spits the compiled executable out as the specified file instead of e.g. `./bin/hello-world`.
+3. **-r / --run** <br/>
+When used, this option simply runs the script directly after a successfull compilation. Handy for quick debugging.
+
 
 **W.I.P**
