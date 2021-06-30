@@ -19,9 +19,8 @@ Before actually compiling and executing anything, we need the Tic compiler. The 
 	Make sure to replace `<filename>.deb` with the name of the file you downloaded in step 1! After executing this command, the compiler should be installed. (If not, contact [me](mailto:sjoerd@marsenaar.com).)
 
 ### Getting used to Ticcomp
-Now we're all good to go! First, validate your installation by running `ticcomp --version`. The correct version should be displayed.
-<br/>![Screenshot](version.png)<br/>
-
-
+Now we're all good to go! First, validate your installation by running `ticcomp --version`. The correct version should be displayed. <br/>
+The ticcomp command comes with a few positional and optional arguments. Run `ticcomp --help` to display them.
+<br/>![Screenshot](help.png)<br/>
 
 **W.I.P**
