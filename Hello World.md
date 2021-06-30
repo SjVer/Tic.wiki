@@ -17,8 +17,6 @@ Before actually compiling and executing anything, we need the Tic compiler. The 
 3. Enter the following command to install ticcomp: <br/>
 ` sudo apt-get install ./<filename>.deb` <br/>
 	Make sure to replace `<filename>.deb` with the name of the file you downloaded in step 1! After executing this command, the compiler should be installed. (If not, contact [me](sjoerd@marsenaar.com).)
-<br/>
-<br/>
 
 ### Getting used to Ticcomp
 Now we're all good to go! First, validate your installation by running `ticcomp --version`. The correct version should be displayed.
