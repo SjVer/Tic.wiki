@@ -22,5 +22,8 @@ Before actually compiling and executing anything, we need the Tic compiler. The 
 Now we're all good to go! First, validate your installation by running `ticcomp --version`. The correct version should be displayed. <br/>
 The ticcomp command comes with a few positional and optional arguments. Run `ticcomp --help` to display them.
 <br/>![Screenshot](help.png)<br/>
+That might be quite a lot at once, so let's break down the options and arguments that'll matter in this series.
+1. input <br/>
+This is the only positional argument, meaning that it must be given. You probably already guessed what you'll need to give here: the Tic script you want to compile.
 
 **W.I.P**
