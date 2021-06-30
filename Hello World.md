@@ -12,12 +12,8 @@ Pretty simple eh? As you can see, Tic does not use semicolons at the end of each
 ### Installing Ticcomp
 Before actually compiling and executing anything, we need the Tic compiler. The installment of ticcomp is pretty straight forward:
 <br/>
-1. Head on over to the [releases page](https://github.com/SjVer/Tic/releases) of Tic's github repository. Here you can find all its releases. Make sure to download the latest one (1.4 as of writing this chapter). The file you have to download is the `.deb` file.
-<br/>
-<br/>
-2. Once downloaded open up your favourite linux terminal and enter the directory you saved the `.deb` file in (probably `~/Downloads`).
-<br/>
-<br/>
+1. Head on over to the [releases page](https://github.com/SjVer/Tic/releases) of Tic's github repository. Here you can find all its releases. Make sure to download the latest one (1.4 as of writing this chapter). The file you have to download is the `.deb` file. <br/>
+2. Once downloaded open up your favourite linux terminal and enter the directory you saved the `.deb` file in (probably `~/Downloads`). <br/>
 3. Enter the following command to install ticcomp: <br/>
 ` sudo apt-get install ./<filename>.deb` <br/>
 	Make sure to replace `<filename>.deb` with the name of the file you downloaded in step 1! After executing this command, the compiler should be installed. (If not, contact [me](sjoerd@marsenaar.com).)
