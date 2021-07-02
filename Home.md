@@ -1,5 +1,9 @@
 # The how-to-Tic Guide
 This series of small tutorials teach you how to use Tic and unleash your creativity on this unique language. I assume that the ones that go through this course already have some basic programming knowledge, so I won't explain things like what exactly functions are or how to do arithmetic. What I will teach you is how Tic's pretty unique syntax works and what its compiler expects of your code. <br/><br/>
+
+The git repository of this wiki has a `samples` directory that includes sample files for all major examples in this course.
+<br/>
+
 This course contains the following chapters:
 
 1. [**Hello World**](https://github.com/SjVer/Tic/wiki/Hello-World) <br/>
