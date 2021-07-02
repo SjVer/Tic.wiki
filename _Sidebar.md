@@ -1,3 +1,5 @@
+[**Home**](https://github.com/SjVer/wiki/Home)
+
 1. [**Hello World**](https://github.com/SjVer/Tic/wiki/Hello-World)
 
 2. [**Variables**](https://github.com/SjVer/Tic/wiki/Variables)
