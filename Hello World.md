@@ -31,7 +31,7 @@ This is the optional argument you'll probably be using the most. When used, an o
 When used, this option simply runs the script directly after a successfull compilation. Handy for quick debugging.
 4. **-v / --verbose** <br/>
 When used, the compiler will spit out an abundance of information such as the intermediate c code. This option is, however, mostly usefull for me, the developer.
-<br/><br/>
+<br/><br/><a/>
 Let's try it out. Firstly, save `PrintLine "Hello World!"` to `hello-world.tic` in your filesystem (I reccomend creating a seperate directory for this course). Then, enter the directory you saved your file to and enter the following command:
 ```
 ticcomp hello-world.tic
