@@ -1,4 +1,4 @@
-[**Home**](https://github.com/SjVer/wiki/Home)
+[**Home**](https://github.com/SjVer/wiki)
 
 1. [**Hello World**](https://github.com/SjVer/Tic/wiki/Hello-World)
 
