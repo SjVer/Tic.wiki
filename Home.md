@@ -12,7 +12,7 @@ After this chapter you will be able to make simplistic but working programs usin
 
 **THIS COURSE IS STILL IN DEVELOPMENT. THE NEXT CHAPTERS ARE BEING WORKED ON.**<br/><br/>
 
-3. **If Statements**
+3. [**3. If-Statements**](https://github.com/SjVer/Tic/wiki/If-Statements)
     - if - then - endif
     - or/and
     - else / elseif
