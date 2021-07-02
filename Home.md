@@ -18,7 +18,7 @@ This chapter also shows you how to install the Tic compiler (linux) and how to u
     - or/and
     - else / elseif
 
-4. **Looping**
+4. **Control Flow**
     - while loops
     - for loops
     - switch-case

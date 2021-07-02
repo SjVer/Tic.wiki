@@ -21,7 +21,7 @@ Before actually compiling and executing anything, we need the Tic compiler. The 
 ### Getting used to Ticcomp
 Now we're all good to go! First, validate your installation by running `ticcomp --version`. The correct version should be displayed. <br/>
 The ticcomp command comes with a few positional and optional arguments. Run `ticcomp --help` to display them.
-<br/>![Screenshot](help.png)<br/>
+<br/>![Screenshot](images/help.png)<br/>
 That might be quite a lot at once, so let's break down the options and arguments that'll matter in this series.
 1. **input** <br/>
 This is the only positional argument, meaning that it must be given. You probably already guessed what you'll need to give here: the Tic script you want to compile.
@@ -29,6 +29,14 @@ This is the only positional argument, meaning that it must be given. You probabl
 This is the optional argument you'll probably be using the most. When used, an output file must be supplied. Using this option simply spits the compiled executable out as the specified file instead of e.g. `./bin/hello-world`.
 3. **-r / --run** <br/>
 When used, this option simply runs the script directly after a successfull compilation. Handy for quick debugging.
-
+4. **-v / --verbose** <br/>
+When used, the compiler will spit out an abundance of information such as the intermediate c code. This option is, however, mostly usefull for me, the developer.
+<br/><br/>
+Let's try it out. Firstly, save `PrintLine "Hello World!"` to `hello-world.tic` in your filesystem (I reccomend creating a seperate directory for this course). Then, enter the directory you saved your file to and enter the following command:
+```
+ticcomp hello-world.tic
+```
+If all goes well, a `bin` directory should appear and within that directory a file called `hello-world`. This is the tic executable! Let's try it out:
+<br/>![Screenshot](images/hello-world.png)<br/>
 
 **W.I.P**
