@@ -47,6 +47,19 @@ Comments can (like in most programming languages) appear in two forms: One-line 
    is ignored as well!
 *#
 ```
+So far, we've only been able to use the variable's initial values. That kind of defeats the purpose of the `constant` hint, doesn't it? So let's change that. <br/>
+The way we set a new value to an existing variable is again really straight-forward: With the `Set` keyword. Here's an example:
+```
+Declare {string} mystring = "Hello "
+Print mystring
+
+Set mystring = "World!"
+PrintLine mystring
+
+# output:
+# Hello World!
+```
+
 
 **W.I.P.**
 <!-- <br/><br/> -->

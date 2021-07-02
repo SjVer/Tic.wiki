@@ -1,0 +1,8 @@
+Declare {string} mystring = "Hello "
+Print mystring
+
+Set mystring = "World!"
+PrintLine mystring
+
+# output:
+# Hello World!

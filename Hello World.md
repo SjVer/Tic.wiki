@@ -8,6 +8,8 @@ I won't let you wait any longer. This is `Hello-World.tic`, Tic's Hello World:
 PrintLine "Hello World!"
 ```
 Pretty simple eh? As you can see, Tic does not use semicolons at the end of each line. Another thing to note is the file extension: `.tic`. This extension is important as it's the only filetype supported by Tic's compiler, which we'll get to next.
+<br/>
+PS: You could also use `Print` instead of `PrintLine`, but that leaves out the trailing newline which just looks uglier.
 
 ### Installing Ticcomp
 Before actually compiling and executing anything, we need the Tic compiler. The installment of ticcomp is pretty straight forward:
