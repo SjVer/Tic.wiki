@@ -5,7 +5,8 @@ After this chapter you will be able to make simplistic but working programs usin
 ### Variable Declaration
 Now that we've got the compiler up and working we can get started with the real stuff. Like in many languages this starts with variables. <br/>
 Something worth noting before we get started is that Tic is a statically typed language. This means that if you declare a variable as a number, it will stay a number for the rest of its lifetime. Doing stuff like assigning a string to a number variable is an error. <br/>
-So how do we declare these variables? That's an easy quesion: using the `Declare` keyword. Let's look at some examples:
+So how do we declare these variables? That's an easy quesion: using the `Declare` keyword. <br/>
+Let's look at some examples:
 ```
 Declare {number} a
 Declare {string} b
@@ -25,8 +26,15 @@ Another feature of hints you'll probably wanna use is a `constant`. A variable d
 ```
 Declare {constant bool} alwaystrue = true
 ```
-No rocket science eh? <br/>
+No rocket science eh? Let's do some basic arithmetic to show off these variables.
+```
+Declare {number} a = 1
+Declare {number} b = 2
 
+PrintLine a + b # outputs: "3"
+PrintLine a * b # outputs: "2"
+PrintLine a / b # outputs: "0.5"
+```
 
 **W.I.P.**
 <!-- <br/><br/> -->

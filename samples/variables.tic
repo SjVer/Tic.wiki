@@ -1,0 +1,6 @@
+Declare {number} a = 1
+Declare {number} b = 2
+
+PrintLine a + b # outputs: "3"
+PrintLine a * b # outputs: "2"
+PrintLine a / b # outputs: "0.5"
