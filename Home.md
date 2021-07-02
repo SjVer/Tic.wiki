@@ -3,15 +3,14 @@ This series of small tutorials teach you how to use Tic and unleash your creativ
 This course contains the following chapters:
 
 1. [**Hello World**](https://github.com/SjVer/Tic/wiki/Hello-World) <br/>
-In this chapter you will introduce you to Tic in the most traditional way possible: a script that prints "Hello World!" to the screen. <br/>
+In this chapter I will introduce you to Tic in the most traditional way possible: a script that prints "Hello World!" to the screen. <br/>
 This chapter also shows you how to install the Tic compiler (linux) and how to use it. At the end of this chapter you will have your first Tic script compiled and executable!
 
-**THIS COURSE IS STILL IN DEVELOPMENT. THE NEXT CHAPTERS ARE BEING WORKED ON.**<br/><br/>
+2. [**Variables**](https://github.com/SjVer/Tic/wiki/Variables) <br/>
+In this chapter you will learn how to declare, set and use variables! Tic's datatypes will also be explained. <br/>
+After this chapter you will be able to make simplistic but working programs using Tic!
 
-2. **Variables**
-    - Declaring variables
-    - Using variables
-    - Arithmetic
+**THIS COURSE IS STILL IN DEVELOPMENT. THE NEXT CHAPTERS ARE BEING WORKED ON.**<br/><br/>
 
 3. **If Statements**
     - if - then - endif

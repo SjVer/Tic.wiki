@@ -1,5 +1,5 @@
 # 1. Hello World
-In this chapter you will introduce you to Tic in the most traditional way possible: a script that prints "Hello World!" to the screen. <br/>
+In this chapter I will introduce you to Tic in the most traditional way possible: a script that prints "Hello World!" to the screen. <br/>
 This chapter also shows you how to install the Tic compiler (linux) and how to use it. At the end of this chapter you will have your first Tic script compiled and executable!
 
 ### Your First Script
@@ -31,12 +31,13 @@ This is the optional argument you'll probably be using the most. When used, an o
 When used, this option simply runs the script directly after a successfull compilation. Handy for quick debugging.
 4. **-v / --verbose** <br/>
 When used, the compiler will spit out an abundance of information such as the intermediate c code. This option is, however, mostly usefull for me, the developer.
-<br/><br/><!-- end of the list -->
+<br/><br/>
 Let's try it out. Firstly, save `PrintLine "Hello World!"` to `hello-world.tic` in your filesystem (I reccomend creating a seperate directory for this course). Then, enter the directory you saved your file to and enter the following command:
 ```
 ticcomp hello-world.tic
 ```
 If all goes well, a `bin` directory should appear and within that directory a file called `hello-world`. This is the tic executable! Let's try it out:
 <br/>![Screenshot](images/hello-world.png)<br/>
-
-**W.I.P**
+It works! Now we can get to the real stuff...
+<br/><br/>
+[**2. Variables**](https://github.com/SjVer/Tic/wiki/Variables)
