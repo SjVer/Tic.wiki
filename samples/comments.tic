@@ -1,0 +1,6 @@
+# This is a one-line comment. Everything after the '#' on the same line will be ignored.
+
+#* This is a block-comment.
+   Everything between the '#*' and the '*#'
+   is ignored as well!
+*#

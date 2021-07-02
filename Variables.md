@@ -26,14 +26,26 @@ Another feature of hints you'll probably wanna use is a `constant`. A variable d
 ```
 Declare {constant bool} alwaystrue = true
 ```
-No rocket science eh? Let's do some basic arithmetic to show off these variables.
+
+### Using variables
+No rocket science so far, eh? Let's do some basic arithmetic to show off these variables.
 ```
 Declare {number} a = 1
 Declare {number} b = 2
 
-PrintLine a + b # outputs: "3"
-PrintLine a * b # outputs: "2"
-PrintLine a / b # outputs: "0.5"
+PrintLine a + b    # outputs: "3"
+PrintLine a * b    # outputs: "2"
+PrintLine a / b    # outputs: "0.5"
+```
+Finally some less simplistic code. And as a bonus you've just learned another important feature: comments. <br/>
+Comments can (like in most programming languages) appear in two forms: One-line comments and block comments:
+```
+# This is a one-line comment. Everything after the '#' on the same line will be ignored.
+
+#* This is a block-comment.
+   Everything between the '#*' and the '*#'
+   is ignored as well!
+*#
 ```
 
 **W.I.P.**
