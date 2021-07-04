@@ -67,4 +67,5 @@ Set mybool = "wrong"
 <br/>
 So now we know how to declare, set and use variables of any type supported by Tic. The next step: If statements.
 <br/><br/>
+# d
 [**3. If-Statements**](https://github.com/SjVer/Tic/wiki/If-Statements)
