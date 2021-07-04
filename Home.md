@@ -5,7 +5,6 @@ The git repository of this wiki has a `samples` directory that includes sample f
 <br/>
 
 This course contains the following chapters:
-[lol](samples/hello-world.tic)
 
 1. [**Hello World**](https://github.com/SjVer/Tic/wiki/Hello-World) <br/>
 In this chapter I will introduce you to Tic in the most traditional way possible: a script that prints "Hello World!" to the screen. <br/>
