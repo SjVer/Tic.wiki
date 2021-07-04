@@ -9,5 +9,12 @@ If true Then
 EndIf
 ```
 It's no mystery what this piece of code does. It prints "true!". <br/>
-
+Let's move up to a bit of a "higher" level... If-else-statements! (wooooow...)
+```
+If false Then
+	PrintLine "this won't be printed!"
+Else
+	PrintLien "but this will..."
+EndIf
+```
 <br/><br/> **W.I.P**
