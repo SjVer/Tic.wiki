@@ -4,7 +4,7 @@
 
 2. [**Variables**](https://github.com/SjVer/Tic/wiki/Variables)
 
-3. [**3. If-Statements**](https://github.com/SjVer/Tic/wiki/If-Statements)
+3. [**If-Statements**](https://github.com/SjVer/Tic/wiki/If-Statements)
 
 **THIS COURSE IS STILL IN DEVELOPMENT. THE NEXT CHAPTERS ARE BEING WORKED ON.**<br/>
 
