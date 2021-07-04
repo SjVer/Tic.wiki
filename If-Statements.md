@@ -14,7 +14,20 @@ Let's move up to a bit of a "higher" level... If-else-statements! (wooooow...)
 If false Then
 	PrintLine "this won't be printed!"
 Else
-	PrintLien "but this will..."
+	PrintLine "but this will..."
 EndIf
 ```
+Again, no mystery what this does. <br/>
+Since you're probably already familiar with this kind of stuff in other languages I'll just show you the rest.
+```
+If 1 == 2 Or 1 == 3 Then
+	PrintLine "won't be printed!"
+ElseIf 1 == 4 And 1 == 5 Then
+	PrintLine "won't be printed!"
+Else
+	PrintLine "but this will!"
+EndIf
+```
+
+
 <br/><br/> **W.I.P**
