@@ -16,10 +16,8 @@ After this chapter you will be able to make simplistic but working programs usin
 
 **THIS COURSE IS STILL IN DEVELOPMENT. THE NEXT CHAPTERS ARE BEING WORKED ON.**<br/><br/>
 
-3. [**3. If-Statements**](https://github.com/SjVer/Tic/wiki/If-Statements)
-    - if - then - endif
-    - or/and
-    - else / elseif
+3. [**3. If-Statements**](https://github.com/SjVer/Tic/wiki/If-Statements) <br/>
+In this chapter you will learn how to use Tic's if-statements. The variations of said statement, including if-else, if-elseif-else, etc. will also be discussed. Comparisons will too be addressed in this chapter.
 
 4. **Control Flow**
     - while loops
