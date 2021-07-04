@@ -31,5 +31,3 @@ EndIf
 No rocket science right? Let's do some control flow stuff! <br/><br/>
 
 [**4. Control Flow**](https://github.com/SjVer/Tic/wiki/Control-Flow)
-
-<br/><br/> **W.I.P**
