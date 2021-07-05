@@ -43,8 +43,8 @@ Comments can (like in most programming languages) appear in two forms: One-line 
 # This is a one-line comment. Everything after the '#' on the same line will be ignored.
 
 #* This is a block-comment.
-   Everything between the '#*' and the '*#'
-   is ignored as well!
+   Everything between the beginning
+   and the end is ignored as well!
 *#
 ```
 So far, we've only been able to use the variable's initial values. That kind of defeats the purpose of the `constant` hint, doesn't it? So let's change that. <br/>

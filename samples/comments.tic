@@ -1,6 +1,6 @@
 # This is a one-line comment. Everything after the '#' on the same line will be ignored.
 
 #* This is a block-comment.
-   Everything between the '#*' and the '*#'
+   Everything between the beginning and the end
    is ignored as well!
 *#
